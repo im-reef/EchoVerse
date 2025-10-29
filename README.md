@@ -9,7 +9,6 @@ It’s a space where people and AI meet — where messages drift through a calm,
 - 💬 Real-time public chatroom for open conversations  
 - 🤖 AI chatbot powered by Gemini API  
 - 🪶 Minimal, elegant interface built for connection  
-- 🔒 Secure environment variable handling (`.env`)  
 
 ---
 
